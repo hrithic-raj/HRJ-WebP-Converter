@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PixelPress • WebP Converter</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><nav><strong><svg width="36" height="36" viewBox="0 0 36 36" fill="#345fff"><path d="M1 23l17 9 17-9v5L18 37 1 28z" opacity=".52"/><path d="M1 15l17 9 17-9v5L18 29 1 20z" opacity=".78"/><path d="M1 10L18 1l17 9-17 9z"/></svg>PixelPress</strong>
+<span class="status">Running locally</span><button id="theme" aria-label="Toggle dark mode"><i data-icon="moon"></i></button></nav></header>
+<main><h1>WebP Converter</h1><p>Convert your images to WebP in batches. Everything stays on your device.</p>
+<div class="grid">
+<section class="upload"><div id="drop">
+<img src="photos.svg" width="214" height="134" alt="">
+<h2>Drop images here</h2><p>PNG, JPG, JPEG, GIF, TIFF, SVG, AVIF &amp; WebP</p>
+<div class="actions"><button id="browse" class="primary"><i data-icon="plus"></i>Add images</button><button id="folder"><i data-icon="folder-open"></i>Add folder</button></div>
+<input type="file" multiple hidden id="files" accept="image/*,.tif,.tiff,.avif"><input type="file" hidden id="directory" webkitdirectory multiple>
+</div></section>
+<section class="settings"><h3><i data-icon="sliders-horizontal"></i>Conversion settings</h3>
+<fieldset id="options"><legend>Compression mode</legend>
+<label><input type="radio" name="mode" value="lossless" checked><span>Lossless<small>Preserve original image quality</small></span></label>
+<label><input type="radio" name="mode" value="optimized"><span>Optimized<small>Smaller files with slight quality loss</small></span></label>
+<div id="qualityBox" hidden>Quality <output id="value">90</output><input id="quality" type="range" min="1" max="100" value="90" aria-label="Quality"></div>
+</fieldset>
+<div class="dimensions"><i data-icon="scaling"></i>Keep original dimensions</div>
+<button class="primary" id="convert" disabled><i data-icon="arrow-right-left"></i><span>Convert to WebP</span></button>
+</section></div>
+<section class="queue"><div class="bar"><h3><i data-icon="list"></i>Image queue <b id="count">0</b></h3><button id="clear" disabled><i data-icon="trash-2"></i>Clear all</button></div>
+<div id="summary" hidden><span aria-live="polite"></span><button id="zip" class="primary" hidden><i data-icon="download"></i>Download ZIP</button></div>
+<div id="empty"><i data-icon="images"></i><div>No images added yet<small>Add images or a folder to get started.</small></div></div><div id="rows"></div></section>
+</main></body></html>

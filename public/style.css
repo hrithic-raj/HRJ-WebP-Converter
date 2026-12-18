@@ -1,0 +1,53 @@
+@font-face{font-family:Inter;src:url(inter.woff2)}
+*{box-sizing:border-box}
+:root{--bg:#f6f8fc;--card:white;--ink:#15203a;--muted:#64718a;--line:#dfe5ef;--blue:#315ff4;--tint:#f3f7ff;--dash:#94b2ff;--green:#138462}
+.dark{color-scheme:dark;--bg:#101522;--card:#192134;--ink:#f0f4ff;--muted:#adbad2;--line:#33415e;--blue:#86aaff;--tint:#1e2b47;--dash:#5475b9;--green:#58d8ae}
+body{background:var(--bg);color:var(--ink);font:14px Inter, sans-serif;margin:0}
+header{background:var(--card);border-bottom:1px solid var(--line)}
+nav,main{width:min(1100px,92%);margin:auto}
+nav,strong,button,a,h3,.bar,.dimensions,.actions,#summary,#empty,.row,.status{display:flex;align-items:center;gap:10px}
+nav{height:77px}strong{font-size:23px;letter-spacing:-1px;font-weight:760}strong svg{width:32px}
+.status{margin-left:auto;font-size:13px;color:var(--muted);font-weight:500;padding-right:14px}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:#18b77e;box-shadow:0 0 0 4px #18b77e16}
+button,a{font:600 14px Inter;color:inherit;cursor:pointer;background:var(--card);border:1px solid var(--line);padding:0 19px;height:44px;border-radius:9px;justify-content:center;gap:8px;text-decoration:none}
+button:hover:enabled,a:hover{border-color:var(--blue);color:var(--blue)}
+button:disabled{opacity:.54;cursor:default}
+.primary{background:#315ff4;color:white;border-color:transparent}
+.primary:hover:enabled{background:#224eda;color:white}
+#theme,.row button,.row a{width:38px;height:38px;padding:0}
+i{display:inline-block;width:19px;height:19px;background:currentColor;mask:center/contain no-repeat;flex:none}
+main{padding:44px 0}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(31px,4vw,40px);letter-spacing:-1.7px;font-weight:730}
+p,small,.dimensions{color:var(--muted);line-height:1.5}
+main>p{font-size:16px;margin:9px 0 30px}
+.grid{display:grid;grid-template-columns:1.68fr 1fr;gap:22px}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 3px 7px #1d376806}
+.upload{padding:18px;display:flex}
+#drop{display:flex;align-items:center;justify-content:center;flex-direction:column;background:var(--tint);border:2px dashed var(--dash);border-radius:12px;width:100%;text-align:center;padding:30px 8px}
+#drop.over{border-color:var(--blue);box-shadow:inset 0 0 0 6px var(--dash)}
+h2{font-size:24px;letter-spacing:-.8px;margin:10px 0 8px}
+.actions{margin-top:25px;gap:12px}
+.settings{padding:26px;display:flex;flex-direction:column}
+h3{font-weight:680;font-size:18px;letter-spacing:-.45px}
+h3 i{color:var(--blue);width:21px;height:21px}
+fieldset{border:none;margin:24px 0 0;padding:0;min-width:0}
+legend{padding:0;font-weight:570;margin-bottom:11px}
+label{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid var(--line);border-radius:11px;cursor:pointer;font-weight:630;font-size:15px}
+label+label{margin-top:10px}
+label:has(:checked){background:var(--tint);border-color:var(--blue);box-shadow:inset 0 0 0 .4px var(--blue)}
+input{margin:0;accent-color:#3462fa}
+input[type=radio]{width:18px;height:18px;flex:none}
+small{display:block;font-size:13px;font-weight:400;margin-top:4px}
+#qualityBox{margin-top:15px}output{float:right}input[type=range]{width:100%;margin-top:8px}
+.dimensions{font-size:13px;margin:19px 0 23px;gap:8px}.dimensions i{width:16px}
+#convert{margin-top:auto;height:47px;font-size:15px}
+.queue{margin-top:24px;overflow:hidden}
+.bar,#summary,.row{padding:16px 26px;justify-content:space-between;border-bottom:1px solid var(--line)}
+b{font-size:13px;border-radius:16px;padding:4px 9px;background:var(--tint);color:var(--blue)}
+#clear{border:none;color:var(--muted);height:34px;padding:0;font-size:13px}
+#clear i{width:16px}
+#empty{justify-content:center;padding:38px 10px;font-weight:600;gap:16px}
+#empty i{color:var(--muted);width:34px;height:34px}
+.row{font-size:13px;flex-wrap:wrap}.name{flex:1;min-width:110px;overflow-wrap:anywhere}.saved{color:var(--green)}.warn{color:#d97924}
+[hidden]{display:none!important}
+@media(max-width:840px){.grid{grid-template-columns:1fr}main{max-width:610px;padding:28px 0}.settings,.bar,.row,#summary{padding:18px}.upload{padding:10px}button{padding:0 12px;font-size:13px}.status{font-size:11px;padding:0}strong{font-size:18px;gap:5px}nav{height:64px}main>p{font-size:14px}#drop p{font-size:12px}#summary{flex-wrap:wrap}.row .name{flex-basis:100%}}
